@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Driver Distraction</title>
+  </head>
+  <body>
+    {% load static %}
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="{% static 'css/index.css' %}"
+    />
+
+    <div class="wrap">
+      <img
+        class="bg"
+        src="https://www.sciencenews.org/wp-content/uploads/2018/02/021718_reviews_machines_main.jpg"
+        alt="background image"
+      />
+      <div class="outer-container">
+        <div class="container">
+          <div class="title">
+            FACE CAMERA <br />
+            <span>(To detect drowsiness)</span>
+          </div>
+
+          <a href="eyeDetection">Eye Detection</a>
+        </div>
+
+        <div class="container">
+          <div class="title">
+            DASHCAM
+            <span>(To detect lanes and Vehicles around)</span>
+          </div>
+
+          <a href="laneDetection">Lane Detection</a>
+
+          <a href="vehicleDetection">Vehicle Detection</a>
+
+          <a href="distanceDetection">Distance Detection</a>
+        </div>
+
+        <div class="container">
+          <div class="title">
+            TRAFFIC SIGN IDENTIFIER
+            <span>(Guide)</span>
+          </div>
+
+          <a href="trafficSignGuide">Traffic Sign Guide</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
